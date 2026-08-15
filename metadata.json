@@ -1,0 +1,6 @@
+{
+  "name": "Dr Anurag Maheshwari - Medical Practice",
+  "description": "Premium, responsive medical practice website for Dr Anurag Maheshwari in Sector 77, Noida, featuring instant WhatsApp appointment booking and patient care information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
